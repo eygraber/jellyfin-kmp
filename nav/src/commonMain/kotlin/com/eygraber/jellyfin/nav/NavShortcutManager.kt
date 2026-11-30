@@ -30,14 +30,16 @@ internal class RealNavShortcutManager : NavShortcutManager {
 
   override val shortcutFlow = shortcuts
 
-  override fun handleKeyEvent(event: KeyEvent): Boolean =
-    when(val environmentSpecificShortcut = handleEnvironmentKeyEvent(event)) {
-      null -> false
-      else -> {
-        shortcuts.tryEmit(environmentSpecificShortcut)
-        true
-      }
+  override fun handleKeyEvent(event: KeyEvent): Boolean {
+    val environmentSpecificShortcut = handleEnvironmentKeyEvent(event)
+    return if(environmentSpecificShortcut == null) {
+      false
     }
+    else {
+      shortcuts.tryEmit(environmentSpecificShortcut)
+      true
+    }
+  }
 }
 
 @Composable

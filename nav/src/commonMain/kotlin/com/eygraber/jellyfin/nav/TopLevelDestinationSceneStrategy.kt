@@ -31,7 +31,7 @@ import androidx.navigation3.scene.SceneStrategyScope
 internal class TopLevelDestinationScene(
   private val entry: NavEntry<NavKey>,
   override val previousEntries: List<NavEntry<NavKey>>,
-  private val onTopLevelDestinationSelected: (JellyfinTopLevelDestination) -> Unit,
+  onTopLevelDestinationSelected: (JellyfinTopLevelDestination) -> Unit,
 ) : Scene<NavKey> {
   override val key: Any = SCENE_KEY
 

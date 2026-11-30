@@ -23,9 +23,9 @@ composeJetpack = "1.13.0"
 composeMaterial3Jetbrains = "1.12.0-alpha03"
 composeNav3 = "1.2.0"
 
-conventions = "0.0.102"
+conventions = "0.0.106"
 
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 detektCompose = "0.6.8"
 
 ejson = "1.0.9"
