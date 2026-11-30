@@ -55,9 +55,9 @@ internal class BottomSheetScene<T : Any>(
   override val key: Any,
   override val previousEntries: List<NavEntry<T>>,
   override val overlaidEntries: List<NavEntry<T>>,
-  private val entry: NavEntry<T>,
-  private val properties: BottomSheetSceneProperties,
-  private val onBack: () -> Unit,
+  entry: NavEntry<T>,
+  properties: BottomSheetSceneProperties,
+  onBack: () -> Unit,
 ) : OverlayScene<T> {
   override val entries: List<NavEntry<T>> = listOf(entry)
 
