@@ -214,7 +214,7 @@ ktlintCustomRules = { module = "com.eygraber.ktlint.rules:ktlint-rules", version
 
 libphonenumber = "io.github.luca992.libphonenumber-kotlin:libphonenumber:0.1.9"
 
-square-molecule = "app.cash.molecule:molecule-runtime:2.2.0"
+square-molecule = "app.cash.molecule:molecule-runtime:2.3.0"
 square-seismic = "com.squareup:seismic:1.0.3"
 sqldelight-androidx-driver = { module = "com.eygraber:sqldelight-androidx-driver", version.ref = "sqldelight-androidx-driver" }
 sqldelight-androidx-driverOpfs = { module = "com.eygraber:sqldelight-androidx-driver-opfs", version.ref = "sqldelight-androidx-driver" }
